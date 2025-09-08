@@ -1,0 +1,29 @@
+# Ignore virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large data files (optional – keep only small samples in repo)
+*.csv
+*.tsv
+*.xlsx
+
+# Model artifacts (handled with Git LFS instead)
+# *.pickle  ← don’t ignore, since you said you want to keep them
+# *.pkl
+# *.h5
+# *.joblib
+
+# VS Code settings
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
